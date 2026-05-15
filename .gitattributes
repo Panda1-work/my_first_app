@@ -1,0 +1,4 @@
+*.psd filter=lfs diff=lfs merge=lfs -text
+*/d/C/Panda_APP/cmdline-tools.zip.psd filter=lfs diff=lfs merge=lfs -text
+cmdline-tools.zip filter=lfs diff=lfs merge=lfs -text
+D:/C/Panda_APP/cmdline-tools.zip/commandlinetools-win-11076708_latest filter=lfs diff=lfs merge=lfs -text
