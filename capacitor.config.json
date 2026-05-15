@@ -1,0 +1,15 @@
+{
+  "appId": "com.panda.studylog",
+  "appName": "简记·学迹",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1500,
+      "backgroundColor": "#F6F9FC",
+      "showSpinner": false
+    }
+  }
+}
